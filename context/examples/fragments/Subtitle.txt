@@ -29,7 +29,7 @@ This guide demonstrates how to customize subtitle styles using the `SubtitleStyl
 
 Before you begin, you'll need a VideoDB API key.
 
-> Get your free API key (for the first 50 uploads, no credit card required!) from the [VideoDB Console](https://console.videodb.io). 🎉
+> Get your free API key (with $10 of credits, no credit card required!) from the [VideoDB Console](https://console.videodb.io). 🎉
 
 Set the API key as an environment variable:
 

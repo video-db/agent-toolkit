@@ -16,7 +16,7 @@ This repo is the earlier version of VideoDB for agents. It came before [VideoDB 
 | **Cursor and other MCP clients** | Add `https://mcp.videodb.io/mcp` as a remote MCP server. [Setup guide](https://docs.videodb.io/pages/mcp/connect?utm_source=github&utm_medium=readme&utm_campaign=agent-toolkit) |
 | **Coding agents with a shell** (Claude Code, Codex, Copilot) | `npx skills add video-db/skills` |
 
-The plugins and the hosted server need no install and no API key in a config file. A free VideoDB account comes with $20 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
+The plugins and the hosted server need no install and no API key in a config file. A free VideoDB account comes with $10 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
 
 ## What this repo had, and where it is now
 

@@ -23,7 +23,7 @@
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io) (Free for the first 50 uploads, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io) (Free to start with $10 of credits, no credit card required!).
 
 # ```python
 # from videodb import connect, play_stream
@@ -292,7 +292,7 @@
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly to the `connect` function or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free for the first 50 uploads, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required!).
 
 # ```python
 # from videodb import connect, play_stream
@@ -565,7 +565,7 @@
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly to the `connect` function or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free for the first 50 uploads, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required!).
 
 # ```python
 # from videodb import connect, play_stream

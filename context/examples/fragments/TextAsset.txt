@@ -30,7 +30,7 @@ This guide introduces `TextAssets` and demonstrates how to overlay text elements
 
 Before proceeding, ensure you have access to VideoDB.
 
-> Get your API key from the [VideoDB Console](https://console.videodb.io). (Free for the first 50 uploads, no credit card required! 🎉)
+> Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required! 🎉)
 
 ```python
 import os
