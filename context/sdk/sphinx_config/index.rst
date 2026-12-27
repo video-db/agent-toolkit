@@ -158,4 +158,34 @@ Module : videodb.shot (`from videodb.shot import class, func`)
    :show-inheritance:
    :undoc-members:
 
+Module : videodb.rtstream (`from videodb.rtstream import class, func`)
+----------------------------------------------------------------------
 
+.. automodule:: videodb.rtstream
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+Module : videodb.capture_session (`from videodb.capture_session import class, func`)
+------------------------------------------------------------------------------------
+
+.. automodule:: videodb.capture_session
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+Module : videodb.capture (`from videodb.capture import class, func`)
+--------------------------------------------------------------------
+
+.. automodule:: videodb.capture
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
+Module : videodb.websocket_client (`from videodb.websocket_client import class, func`)
+--------------------------------------------------------------------------------------
+
+.. automodule:: videodb.websocket_client
+   :members:
+   :show-inheritance:
+   :undoc-members:
