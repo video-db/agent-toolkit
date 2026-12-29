@@ -214,7 +214,7 @@ Get your API key from
 
 [VideoDB Console](https://console.videodb.io/)
 
-. ( Free to start with $10 of credits, No credit card required ) 🎉
+. It's free to start, no credit card needed.
 
 import os
 

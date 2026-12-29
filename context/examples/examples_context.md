@@ -459,7 +459,7 @@ This revised version is more professional, easier to read, and gets straight to 
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io) (Free to start with $10 of credits, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). It's free to start, no credit card needed.
 
 # ```python
 # from videodb import connect, play_stream
@@ -728,7 +728,7 @@ This revised version is more professional, easier to read, and gets straight to 
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly to the `connect` function or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). It's free to start, no credit card needed.
 
 # ```python
 # from videodb import connect, play_stream
@@ -1001,7 +1001,7 @@ This revised version is more professional, easier to read, and gets straight to 
 
 # Establish a connection to VideoDB using your API key. You can either pass the API key directly to the `connect` function or set the `VIDEO_DB_API_KEY` environment variable.
 
-# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required!).
+# > 💡 Get your API key from the [VideoDB Console](https://console.videodb.io). It's free to start, no credit card needed.
 
 # ```python
 # from videodb import connect, play_stream
@@ -1276,7 +1276,7 @@ This guide demonstrates how to customize subtitle styles using the `SubtitleStyl
 
 Before you begin, you'll need a VideoDB API key.
 
-> Get your free API key (with $10 of credits, no credit card required!) from the [VideoDB Console](https://console.videodb.io). 🎉
+> Get your API key from the [VideoDB Console](https://console.videodb.io). It's free to start, no credit card needed.
 
 Set the API key as an environment variable:
 
@@ -1693,7 +1693,7 @@ This guide introduces `TextAssets` and demonstrates how to overlay text elements
 
 Before proceeding, ensure you have access to VideoDB.
 
-> Get your API key from the [VideoDB Console](https://console.videodb.io). (Free to start with $10 of credits, no credit card required! 🎉)
+> Get your API key from the [VideoDB Console](https://console.videodb.io). It's free to start, no credit card needed.
 
 ```python
 import os
