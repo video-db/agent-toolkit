@@ -2,6 +2,7 @@ name: Update Master Markdown File and Tag
 
 on:
   push:
+    branches: [main]
     # Trigger when any markdown file is changed (adjust paths as needed)
     paths:
       - "**/*.md"
@@ -9,7 +10,7 @@ on:
 
 jobs:
   update-master:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     permissions:
       contents: write
